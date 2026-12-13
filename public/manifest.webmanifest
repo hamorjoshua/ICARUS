@@ -1,12 +1,12 @@
 {
-  "name": "Coupled-Cost Stack",
-  "short_name": "ICARUS",
+  "name": "07 \u00b7 Yield Stack",
+  "short_name": "Yield Stack",
   "description": "Finish six loops with 25 points before the fourth breach.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#151a1c",
-  "theme_color": "#151a1c",
+  "background_color": "#f6f3e9",
+  "theme_color": "#f6f3e9",
   "icons": [
     {
       "src": "./icon-192.png",
