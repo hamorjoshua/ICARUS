@@ -1,4 +1,4 @@
-# ICARUS
+# 07 · Yield Stack
 Coupled-Cost Stack
 
 ## Run
